@@ -40,4 +40,4 @@
 Если бот нашел профиль, но вы видите что он не Ваш - попробуйте указать имя
 правильно или обратитесь к администрации
 
-[Далее](https://github.com/UselessHumster/football_bot_docs/wiki/rate_referee)
+[Далее](https://github.com/UselessHumster/football_bot_docs/wiki/referee_rate)
