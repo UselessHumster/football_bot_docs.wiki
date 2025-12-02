@@ -10,3 +10,5 @@
 2. ФИО (они должны совпадать с ФИО указанными в AFL)
 
 Готово!
+
+[Далее](https://github.com/UselessHumster/football_bot_docs/wiki/main_menu)
