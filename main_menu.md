@@ -18,3 +18,6 @@
 
 1. Изменить свои ФИО
 2. Связать свой профиль с профилем лиги AFL
+
+
+[Далее](https://github.com/UselessHumster/football_bot_docs/wiki/user_profile)
