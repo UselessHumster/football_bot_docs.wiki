@@ -12,7 +12,7 @@
 
 ## Работа с меню
 
-### 👤 Профиль
+### [👤 Профиль](https://github.com/UselessHumster/football_bot_docs/wiki/user_profile)
 
 Во вкладке "👤 Профиль" каждый пользователь может:
 
