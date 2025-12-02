@@ -1,1 +1,0 @@
-[Далее](https://github.com/UselessHumster/football_bot_docs/wiki/main_menu)
